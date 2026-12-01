@@ -10,7 +10,7 @@ html, body {
     box-sizing: border-box;
 }
 
-body{
+body {
     font-family: "Abhaya Libre", serif;
     font-weight: 400;
     font-style: normal;
@@ -29,13 +29,12 @@ header {
     border-radius: 20px;
 }
 
-
 header > h1 {
     font-size: 0.9rem;
     font-weight: 500;
 }
 
-.main{
+.main {
     display: flex;
     flex-direction: row;
     align-items: flex-start;
@@ -46,11 +45,10 @@ header > h1 {
 
 .boxes,
 .sidebar {
-  overflow-wrap: anywhere;
+    overflow-wrap: anywhere;
 }
 
-
-.boxes{
+.boxes {
     flex: 1;
     min-width: 0;
     display: flex;
@@ -59,15 +57,14 @@ header > h1 {
 }
 
 .first-two-boxes,
-.second-two-boxes{
-    flex: 100%;
+.second-two-boxes {
     min-width: 0;
     display: flex;
     flex-direction: row;
     gap: 15px;
 }
 
-.sidebar{
+.sidebar {
     flex: 0 0 35%;
     min-width: 0;
     display: flex;
@@ -78,25 +75,33 @@ header > h1 {
 .box1,
 .box2,
 .box3,
-.special-box,
+.box4,
 .timeline,
 .socials {
-  padding: 10px;
-  border-radius: 20px;
-  overflow-wrap: anywhere;
+    padding: 10px;
+    border-radius: 20px;
+    overflow-wrap: anywhere;
 }
 
 .box1,
 .box2,
 .box3,
 .timeline,
-.socials{
+.socials {
     background-color: #E9DDF8;
 }
 
-.box1{
+/* MERGE LØST: Beholder felles størrelsesregler fra contact-box. */
+.box1,
+.box3,
+.box4 {
     flex: 1;
     min-width: 0;
+}
+
+/* MERGE LØST: Beholder box1-layouten fra first-box.
+   flex og min-width ligger i fellesregelen over. */
+.box1 {
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -106,6 +111,7 @@ header > h1 {
     position: relative;
 }
 
+/* MERGE LØST: Beholder time-icon fra first-box. */
 .time-icon {
     position: absolute;
     top: 5%;
@@ -127,7 +133,8 @@ header > h1 {
     -webkit-mask-position: center;
 }
 
-.box2{
+/* MERGE LØST: Fjerner konfliktmarkører og duplisert min-width. */
+.box2 {
     flex: 0 0 35%;
     overflow: hidden;
     padding: 0;
@@ -135,7 +142,7 @@ header > h1 {
     max-width: 35%;
 }
 
-.box2 > img{
+.box2 > img {
     display: block;
     width: 100%;
     height: 100%;
@@ -143,20 +150,57 @@ header > h1 {
     object-position: center;
 }
 
-.special-box{
+.box4 {
     background-color: #C9ADE9;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 10px;
+    box-sizing: border-box;
+    position: relative;
+    height: 200px;
 }
 
-.socials{
-    
+.email-icon {
+    position: absolute;
+    top: 10%;
+    right: 5%;
+    width: 15%;
+    aspect-ratio: 1;
+
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-color: #E9DDF8;
+
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+}
+
+.email-icon:hover{
+    background-color: #000000;
+}
+
+.box1,
+.box4 {
+    padding-inline: 30px;
+}
+
+.socials {
     display: flex;
     flex-direction: row;
     text-align: center;
     justify-content: center;
-    justify-content:space-evenly;
+    justify-content: space-evenly;
 }
 
-.socials > a{
+.socials > a {
     font-family: "Fragment Mono", monospace;
     font-weight: 400;
     font-style: normal;
@@ -165,9 +209,8 @@ header > h1 {
     text-decoration: none;
 }
 
-
 @media (max-width: 768px) {
-   .container {
+    .container {
         margin: 20px 10px;
     }
 
@@ -176,11 +219,10 @@ header > h1 {
     }
 
     .boxes,
-    .special-box,
+    .box4,
     .sidebar,
     .socials {
         width: 100%;
         position: static;
     }
-
 }

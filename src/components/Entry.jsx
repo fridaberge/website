@@ -40,8 +40,19 @@ export default function Entry() {
                 <article className="box3">
                     <h1>hello from box3</h1>
                 </article>
-                <article className="special-box">
-                <h1>hello from special box</h1>
+                <article className="box4">
+
+                    <a
+                        className="email-icon"
+                        href="mailto:fridatberge@gmail.com"
+                        title="fridatberge@gmail.com"
+                        style={{
+                            maskImage: `url("${base}images/email.png")`,
+                            WebkitMaskImage: `url("${base}images/email.png")`,
+                        }}
+                        aria-label="Send meg en e-post"
+                    />
+                <h1>Contact me</h1>
                 </article>
             </section>
         </div>
