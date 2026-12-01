@@ -152,6 +152,44 @@ header > h1 {
 
 .box4 {
     background-color: #C9ADE9;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 10px;
+    box-sizing: border-box;
+    position: relative;
+    height: 200px;
+}
+
+.email-icon {
+    position: absolute;
+    top: 10%;
+    right: 5%;
+    width: 15%;
+    aspect-ratio: 1;
+
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-color: #E9DDF8;
+
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+}
+
+.email-icon:hover{
+    background-color: #000000;
+}
+
+.box1,
+.box4 {
+    padding-inline: 30px;
 }
 
 .socials {
