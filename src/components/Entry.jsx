@@ -16,8 +16,8 @@ export default function Entry() {
                 <article className="box3">
                     <h1>hello from box3</h1>
                 </article>
-                <article className="special-box">
-                <h1>hello from special box</h1>
+                <article className="box4">
+                <h1>Contact me</h1>
                 </article>
             </section>
         </div>

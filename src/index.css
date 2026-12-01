@@ -55,7 +55,6 @@ header > h1 {
 
 .first-two-boxes,
 .second-two-boxes{
-    flex: 100%;
     min-width: 0;
     display: flex;
     flex-direction: row;
@@ -73,7 +72,7 @@ header > h1 {
 .box1,
 .box2,
 .box3,
-.special-box,
+.box4,
 .timeline,
 .socials {
   padding: 10px;
@@ -89,8 +88,16 @@ header > h1 {
     background-color: #E9DDF8;
 }
 
+.box1,
+.box3,
+.box4 {
+    flex: 1;
+    min-width: 0;
+}
+
 .box2{
-    height: 300px;
+    flex: 0 0 35%;
+    min-width: 0;
     overflow: hidden;
     padding: 0;
 }
@@ -103,7 +110,7 @@ header > h1 {
     object-position: center;
 }
 
-.special-box{
+.box4{
     background-color: #C9ADE9;
 }
 
@@ -136,7 +143,7 @@ header > h1 {
     }
 
     .boxes,
-    .special-box,
+    .box4,
     .sidebar,
     .socials {
         width: 100%;
