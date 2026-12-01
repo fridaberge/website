@@ -29,7 +29,8 @@ export default function Entry() {
                         aria-label={`Icon for ${timeOfDay}`}
                         />
                         
-                    <h1>Welcome and good {timeOfDay}!</h1>
+                    <h1>Hi good {timeOfDay}!</h1>
+                    <p>Welcome to my website. Here you have the chance to get to know me better. This page has an overview of my academic history as well as my hobbies. Feel free to reach out!</p>
                 </article>
                 <article className="box2">
                     <img src={`${base}images/pb.jpg`} alt="Picture of Frida" />
@@ -37,11 +38,7 @@ export default function Entry() {
                 </article>
             </section>
             <section className = "second-two-boxes">
-                <article className="box3">
-                    <h1>hello from box3</h1>
-                </article>
                 <article className="box4">
-
                     <a
                         className="email-icon"
                         href="mailto:fridatberge@gmail.com"
@@ -53,6 +50,51 @@ export default function Entry() {
                         aria-label="Send meg en e-post"
                     />
                 <h1>Contact me</h1>
+                </article>
+                <article className="hobbies">
+                    <h1>My hobbies</h1>
+                    <p>Click on the icons to explore my hobbies</p>
+                    <section className="hobby-icons">
+                        <span
+                            className="crochet-icon"
+                            style={{
+                                maskImage: `url("${base}images/crochet.png")`,
+                                WebkitMaskImage: `url("${base}images/crochet.png")`,
+                            }}
+                            role="img"
+                            aria-label={`Icon for crochet`}
+                            />
+
+                         <span
+                            className="skating-icon"
+                            style={{
+                                maskImage: `url("${base}images/ice-skate.png")`,
+                                WebkitMaskImage: `url("${base}images/ice-skate.png")`,
+                            }}
+                            role="img"
+                            aria-label={`Icon for ice-skating`}
+                            />
+
+                         <span
+                            className="diving-icon"
+                            style={{
+                                maskImage: `url("${base}images/diving.png")`,
+                                WebkitMaskImage: `url("${base}images/diving.png")`,
+                            }}
+                            role="img"
+                            aria-label={`Icon for diving`}
+                            />
+
+                         <span
+                            className="nail-icon"
+                            style={{
+                                maskImage: `url("${base}images/nail.png")`,
+                                WebkitMaskImage: `url("${base}images/nail.png")`,
+                            }}
+                            role="img"
+                            aria-label={`Icon for nail`}
+                            />
+                        </section>
                 </article>
             </section>
         </div>
