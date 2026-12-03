@@ -62,6 +62,7 @@ header > h1 {
     display: flex;
     flex-direction: row;
     gap: 15px;
+    align-items: stretch;
 }
 
 .sidebar {
@@ -74,7 +75,7 @@ header > h1 {
 
 .box1,
 .box2,
-.hobbies,
+.hobbies-box,
 .box4,
 .timeline,
 .socials {
@@ -85,22 +86,19 @@ header > h1 {
 
 .box1,
 .box2,
-.hobbies,
+.hobbies-box,
 .timeline,
 .socials {
     background-color: #E9DDF8;
 }
 
-/* MERGE LØST: Beholder felles størrelsesregler fra contact-box. */
 .box1,
-.hobbies,
+.hobbies-box,
 .box4 {
     flex: 1;
     min-width: 0;
 }
 
-/* MERGE LØST: Beholder box1-layouten fra first-box.
-   flex og min-width ligger i fellesregelen over. */
 .box1 {
     display: flex;
     flex-direction: column;
@@ -109,16 +107,15 @@ header > h1 {
     padding: 10px;
     box-sizing: border-box;
     position: relative;
+    padding-top: 70px;
 }
 
-/* MERGE LØST: Beholder time-icon fra first-box. */
 .time-icon {
     position: absolute;
-    top: 5%;
+    top: 20px;
     right: 5%;
-    width: 15%;
-    aspect-ratio: 1;
 
+    aspect-ratio: 1;
     display: inline-block;
     width: 40px;
     height: 40px;
@@ -133,13 +130,12 @@ header > h1 {
     -webkit-mask-position: center;
 }
 
-/* MERGE LØST: Fjerner konfliktmarkører og duplisert min-width. */
 .box2 {
     flex: 0 0 35%;
     overflow: hidden;
     padding: 0;
-    min-width: 0;
-    max-width: 35%;
+    min-width: 260px;
+    max-width: 100%;
 }
 
 .box2 > img {
@@ -151,21 +147,38 @@ header > h1 {
 }
 
 .box4 {
-    flex: 0 0 35%;
+    flex: 0 1 auto;
     background-color: #C9ADE9;
+    width: max-content;
+    min-width: 200px;
+    max-width: 100%;
+
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
     align-items: flex-start;
-    padding: 10px;
-    box-sizing: border-box;
     position: relative;
-    height: 200px;
+    height: auto;
+    min-width: 200px;
+    padding-top: 80px;
+
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
+
+.box4 > h1{
+    width: 100%;
+    margin: 0;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
 }
 
 .email-icon {
     position: absolute;
-    top: 10%;
+    top: 20px;
     right: 5%;
     width: 15%;
     aspect-ratio: 1;
@@ -188,20 +201,33 @@ header > h1 {
     background-color: #000000;
 }
 
-.hobbies{
+.hobbies-box{
     position: relative;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.box1 > :is(h1, p),
+.hobbies-box > :is(h1, p) {
+    margin: 0;
 }
 
 .hobby-icons{
-    position: absolute;
-    top: 20px;
-    right: 20px;
+    position: static;
+    order: -1;
+    align-self: flex-end;
 
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end;
     align-items: center;
     gap: 12px;
 
+    max-width: 100%;
+    margin-bottom: 28px;
 }
 
 .hobby-icons > span {
@@ -226,7 +252,7 @@ header > h1 {
 
 .box1,
 .box4,
-.hobbies {
+.hobbies-box {
     padding-inline: 30px;
 }
 
@@ -236,6 +262,9 @@ header > h1 {
     text-align: center;
     justify-content: center;
     justify-content: space-evenly;
+
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
 .socials > a {
@@ -247,7 +276,9 @@ header > h1 {
     text-decoration: none;
 }
 
-@media (max-width: 768px) {
+/* ENDRET: Sidekolonnen flyttes under hovedinnholdet tidligere,
+   slik at bilde og tekst får bedre plass. */
+@media (max-width: 1000px) {
     .container {
         margin: 20px 10px;
     }
@@ -257,10 +288,48 @@ header > h1 {
     }
 
     .boxes,
-    .box4,
     .sidebar,
     .socials {
         width: 100%;
-        position: static;
+    }
+
+    .sidebar {
+        flex: auto;
+    }
+}
+
+/* NYTT: På små skjermer legges også boksene under hverandre. */
+@media (max-width: 650px) {
+    .first-two-boxes,
+    .second-two-boxes {
+        flex-direction: column;
+    }
+
+    .box1,
+    .box2,
+    .box4,
+    .hobbies-box {
+        flex: auto;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .box2 {
+        height: 500px;
+    }
+
+    .box2 > img {
+        height: 100%;
+    }
+
+    .box4 {
+        min-height: 200px;
+    }
+
+    .box1,
+    .box4,
+    .hobbies-box {
+        padding-inline: 20px;
     }
 }
