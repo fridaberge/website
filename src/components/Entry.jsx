@@ -30,7 +30,7 @@ export default function Entry() {
                         />
                         
                     <h1>Hi good {timeOfDay}!</h1>
-                    <p>Welcome to my website. Here you have the chance to get to know me better. This page has an overview of my academic history as well as my hobbies. Feel free to reach out!</p>
+                    <p>Welcome to my website. Here you have the chance to get to know me better. This page has an overview of my academic history as well as my hobbies. Feel free to reach out if you want to meet for a little chat!</p>
                 </article>
                 <article className="box2">
                     <img src={`${base}images/pb.jpg`} alt="Picture of Frida" />
