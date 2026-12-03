@@ -51,7 +51,7 @@ export default function Entry() {
                     />
                 <h1>Contact me</h1>
                 </article>
-                <article className="hobbies">
+                <article className="hobbies-box">
                     <h1>My hobbies</h1>
                     <p>Click on the icons to explore my hobbies</p>
                     <section className="hobby-icons">
