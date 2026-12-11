@@ -1,0 +1,215 @@
+/* Sidekolonnen */
+
+.sidebar {
+    --timeline-purple: #563477;
+    --timeline-background: #E9DDF8;
+    --timeline-text: #30233d;
+    --timeline-muted: #655372;
+
+    flex: 0 0 35%;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    overflow-wrap: anywhere;
+}
+
+.sidebar,
+.sidebar *,
+.sidebar *::before,
+.sidebar *::after {
+    box-sizing: border-box;
+}
+
+/* Tidslinjens bakgrunn og overskrift */
+
+.sidebar .timeline {
+    height: auto;
+    padding: 28px 16px;
+    border-radius: 20px;
+    background-color: var(--timeline-background);
+    color: var(--timeline-text);
+    overflow-wrap: anywhere;
+}
+
+.sidebar .timeline-heading {
+    margin: 0 0 28px;
+    color: var(--timeline-purple);
+    font-size: 1.5rem;
+    line-height: 1.25;
+    text-align: center;
+}
+
+/* Liste og loddrett linje */
+
+.sidebar .timeline-list {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sidebar .timeline-list::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    bottom: 8px;
+    left: 50%;
+
+    width: 3px;
+    border-radius: 3px;
+    background-color: var(--timeline-purple);
+
+    transform: translateX(-50%);
+}
+
+/* To like brede kolonner */
+
+.sidebar .timeline-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    padding-bottom: 30px;
+}
+
+.sidebar .timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+/* Punkt på linjen */
+
+.sidebar .timeline-item::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 4px;
+    left: 50%;
+
+    width: 12px;
+    height: 12px;
+
+    border: 3px solid var(--timeline-background);
+    border-radius: 50%;
+    background-color: var(--timeline-purple);
+
+    transform: translateX(-50%);
+}
+
+/* Datoer til venstre */
+
+.sidebar .timeline-date {
+    min-width: 0;
+    padding-right: 22px;
+
+    color: var(--timeline-purple);
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: right;
+}
+
+/* Beskrivelse til høyre */
+
+.sidebar .timeline-content {
+    min-width: 0;
+    padding-left: 22px;
+}
+
+.sidebar .timeline-title {
+    margin: 0 0 5px;
+    font-size: 1rem;
+    line-height: 1.35;
+}
+
+.sidebar .timeline-place {
+    margin: 0 0 7px;
+    color: var(--timeline-purple);
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.sidebar .timeline-description {
+    margin: 0;
+    color: var(--timeline-muted);
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+/* Sosiale medier */
+
+.sidebar .socials {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 12px;
+
+    padding: 10px;
+    border-radius: 20px;
+    background-color: var(--timeline-background);
+
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.sidebar .socials > a {
+    font-family: "Fragment Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+    color: #000000;
+    text-decoration: none;
+}
+
+.sidebar .socials > a:hover {
+    color: var(--timeline-purple);
+    text-decoration: underline;
+}
+
+.sidebar .socials > a:focus-visible {
+    outline: 2px solid var(--timeline-purple);
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
+/* Sidekolonnen legges under hovedinnholdet */
+
+@media (max-width: 1000px) {
+    .sidebar {
+        flex: auto;
+        width: 100%;
+    }
+
+    .sidebar .socials {
+        width: 100%;
+    }
+}
+
+/* Tilpasning til små skjermer */
+
+@media (max-width: 400px) {
+    .sidebar .timeline {
+        padding: 24px 12px;
+    }
+
+    .sidebar .timeline-date {
+        padding-right: 15px;
+        font-size: 0.75rem;
+    }
+
+    .sidebar .timeline-content {
+        padding-left: 15px;
+    }
+
+    .sidebar .timeline-title {
+        font-size: 0.9rem;
+    }
+
+    .sidebar .timeline-place,
+    .sidebar .timeline-description {
+        font-size: 0.8rem;
+    }
+}
