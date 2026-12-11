@@ -97,6 +97,43 @@ export default function Entry() {
                         </section>
                 </article>
             </section>
+
+            <section className="third-two-boxes">
+                <a
+                    className="hobbies-box page-box"
+                    href={`${base}projects/`}
+                >
+                    <h1>Projects</h1>
+
+                    <div className="hobby-icons" aria-hidden="true">
+                        <span
+                            className="projects-icon"
+                            style={{
+                                maskImage: `url("${base}images/projects.png")`,
+                                WebkitMaskImage: `url("${base}images/projects.png")`,
+                            }}
+                        />
+                    </div>
+                </a>
+
+                <a
+                    className="hobbies-box page-box"
+                    href={`${base}travel/`}
+                >
+                    <h1>Travel</h1>
+
+                    <div className="hobby-icons" aria-hidden="true">
+                        <span
+                            className="travel-icon"
+                            style={{
+                                maskImage: `url("${base}images/travel.png")`,
+                                WebkitMaskImage: `url("${base}images/travel.png")`,
+                            }}
+                        />
+                    </div>
+                </a>
+            </section>
+            
         </div>
     )
     
