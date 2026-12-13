@@ -1,16 +1,103 @@
-# React + Vite
+# Personal Portfolio — Work in Progress
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio website, built with React and Vite to present my background, technical skills and projects.
 
-Currently, two official plugins are available:
+> **Status: Under development.**  
+> This website is not finished. Content, styling and functionality may be incomplete or change as development continues.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About
 
-## React Compiler
+The portfolio is intended to bring together my work in robotics, embedded systems, software development and machine learning, alongside information about my education and experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- HTML and CSS
+- Vite
+- ESLint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Running Locally
+
+### Prerequisites
+
+Install Node.js and npm. Use a Node.js version compatible with the Vite version listed in `package.json`.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/fridaberge/website.git
+cd website
+```
+
+### 2. Install dependencies
+
+```bash
+npm ci
+```
+
+This installs the dependencies recorded in `package-lock.json`.
+
+### 3. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL printed in the terminal.
+
+The development server updates the page as you edit the source files.
+
+### 4. Stop the server
+
+Press `Ctrl+C` in the terminal.
+
+## Production Build
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+The generated files are placed in the `dist/` folder.
+
+To preview the build locally:
+
+```bash
+npm run preview
+```
+
+Open the URL printed in the terminal. This preview server is for checking the build locally, not for production hosting.
+
+## Project Structure
+
+```text
+website/
+├── .github/
+│   └── workflows/   # GitHub Actions workflow files
+├── public/          # Static assets
+├── src/             # React source code and styles
+├── index.html       # HTML entry point
+├── package.json     # Project scripts and dependencies
+├── package-lock.json
+├── vite.config.js   # Vite configuration
+└── README.md
+```
+
+## Planned Work
+
+- Complete and review the portfolio content.
+- Refine the layout and visual design.
+- Improve responsiveness across screen sizes.
+- Review accessibility and navigation.
+- Test links and project information.
+
+This list describes intended improvements, not completed features.
+
+## Author
+
+**Frida Berge**
+
+- [GitHub](https://github.com/fridaberge)
+- [LinkedIn](https://www.linkedin.com/in/fridatberge)
