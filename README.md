@@ -17,6 +17,14 @@ The portfolio is intended to bring together my work in robotics, embedded system
 - Vite
 - ESLint
 
+## View the Website
+
+**[Open the live portfolio](https://fridaberge.github.io/website/)**
+
+The website is hosted on GitHub Pages and can be viewed directly in your browser—no downloads or installation required.
+
+> **Work in progress:** The website is not finished. Some content, styling and features may be incomplete or change.
+
 ## Running Locally
 
 ### Prerequisites
