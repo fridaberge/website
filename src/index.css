@@ -272,7 +272,10 @@ header > h1 {
     margin-bottom: 28px;
 }
 
-.hobby-icons > span {
+/* Samme ikonstil for både span-elementer og lenker */
+
+.hobby-icons > span,
+.hobby-icons > a {
     position: static;
     inset: auto;
 
@@ -290,6 +293,19 @@ header > h1 {
     -webkit-mask-size: contain;
     -webkit-mask-repeat: no-repeat;
     -webkit-mask-position: center;
+}
+
+/* Klikkbare hobbyikoner */
+
+.hobby-icons > a {
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.hobby-icons > a:hover,
+.hobby-icons > a:focus-visible {
+    background-color: #76549B;
 }
 
 .box1,
