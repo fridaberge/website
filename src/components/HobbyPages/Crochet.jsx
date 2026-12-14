@@ -8,7 +8,7 @@ const sections = [
     id: "plants",
     title: "Plants",
     description:
-      "A little collection of crochet plants — no watering needed!",
+      "The plant projects started with a DIY christmas present from a friend. Eventually, all my friends had plants in their room.",
     images: [
       { file: "plant1.png", alt: "Crochet plant 1" },
       { file: "plant2.png", alt: "Crochet plant 2" },
@@ -20,7 +20,7 @@ const sections = [
   {
     id: "tops",
     title: "Tops",
-    description: "Handmade tops in different colours and styles.",
+    description: "Summertops where the reason I started crocheting. I perfer those with holes or cropped beacause its quicker hihi.",
     images: [
       {
         file: "halter.png",
@@ -41,7 +41,7 @@ const sections = [
     id: "beanies",
     title: "Head Pieces",
     description:
-      "Cosy crochet beanies for colder days and outdoor adventures.",
+      "Beanies are the best things to crochet! Theyre so quick and easy to make during a flight or while watching TV.",
     images: [
       { file: "beanie.png", alt: "Crochet beanie" },
       { file: "stripedbeanie.png", alt: "Striped crochet beanie" },
@@ -56,7 +56,7 @@ const sections = [
   {
     id: "food",
     title: "Food",
-    description: "Little crochet treats, do not eat!",
+    description: "Making food with faces became my obsession after I bought a book with recipies (pun intended).",
     images: [
       { file: "cutefood.png", alt: "Small crochet food creations" },
       { file: "avokado.png", alt: "Avokado" },
@@ -68,7 +68,7 @@ const sections = [
   {
     id: "bags",
     title: "Bags",
-    description: "To bring your essentials <3",
+    description: "Also quick and easy! To bring your essentials <3",
     images: [
       { file: "smallbags.png", alt: "Small crochet bags" },
       { file: "bag.png", alt: "Yellow Bag" },
@@ -78,7 +78,7 @@ const sections = [
   {
     id: "christmas-projects",
     title: "Christmas",
-    description: "To make the hollidays festive",
+    description: "No better way to find the christmas spirit than crocheting!",
     images: [
       { file: "santa.png", alt: "Santa" },
       { file: "santabeanie.png", alt: "Santa Beanie" },
@@ -97,7 +97,7 @@ export default function Crochet() {
     >
       <HobbyLayout
         title="My crochet projects"
-        description="A collection of things I have made, one stitch at a time."
+        description="It all started one December night. My exams ended early and I had to find a hobby to kill time between my skating practices."
       >
         <div
           style={{
