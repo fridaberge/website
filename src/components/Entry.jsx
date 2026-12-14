@@ -29,6 +29,7 @@ export default function Entry() {
           />
 
           <h1>Hi good {timeOfDay}!</h1>
+
           <p>
             Welcome to my website. Here you have the chance to get to know me
             better. This page has an overview of my academic history as well as
@@ -54,6 +55,7 @@ export default function Entry() {
             }}
             aria-label="Send meg en e-post"
           />
+
           <h1>Contact me</h1>
         </article>
 
@@ -64,7 +66,7 @@ export default function Entry() {
           <section className="hobby-icons">
             <a
               className="crochet-icon"
-              href={`${base}crochet/`}
+              href={`${base}#/crochet`}
               title="Explore my crochet projects"
               style={{
                 maskImage: `url("${base}images/crochet.png")`,
@@ -107,10 +109,7 @@ export default function Entry() {
       </section>
 
       <section className="third-two-boxes">
-        <a
-          className="hobbies-box page-box"
-          href={`${base}projects/`}
-        >
+        <a className="hobbies-box page-box" href={`${base}projects/`}>
           <h1>Projects</h1>
 
           <div className="hobby-icons" aria-hidden="true">
@@ -124,10 +123,7 @@ export default function Entry() {
           </div>
         </a>
 
-        <a
-          className="hobbies-box page-box"
-          href={`${base}travel/`}
-        >
+        <a className="hobbies-box page-box" href={`${base}travel/`}>
           <h1>Travel</h1>
 
           <div className="hobby-icons" aria-hidden="true">
