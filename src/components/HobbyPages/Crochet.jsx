@@ -49,6 +49,10 @@ const sections = [
     description: "Little crochet treats, made just for fun.",
     images: [
       { file: "cutefood.png", alt: "Small crochet food creations" },
+      { file: "avokado.png", alt: "Avokado" },
+      { file: "avokadotoast.png", alt: "Avokadotoast" },
+      { file: "egg.png", alt: "Egg" },
+      { file: "sushi.png", alt: "Sushi" },
     ],
   },
   {
@@ -59,6 +63,8 @@ const sections = [
     images: [
       { file: "smallbags.png", alt: "Small crochet bags" },
       { file: "dog.png", alt: "Crochet dog project" },
+      { file: "santa.png", alt: "Santa" },
+      { file: "santabeanie.png", alt: "Santa Beanie" },
     ],
   },
 ];
